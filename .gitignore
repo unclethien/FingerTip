@@ -1,0 +1,8 @@
+.build/
+app/
+.swiftpm/
+.DS_Store
+*.xcodeproj/xcuserdata/
+audit.log
+logs/
+.claude/agent-memory/
